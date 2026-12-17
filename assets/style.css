@@ -448,6 +448,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 /* illustration of me commuting, placed on the route by main.js */
 .timeline-rider {
 	--hair: #1c1917;
+	--skin: #c08552;       /* warm brown */
+	--skin-shade: #9b6538; /* ear */
 	position: absolute;
 	top: 0;
 	left: 0;
@@ -469,12 +471,12 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .rider-torso { stroke: url(#batik); stroke-width: 5.4; }
 .rider-sleeve { stroke: url(#batik); stroke-width: 3.6; }
 .rider-leg { stroke-width: 3.4; }
-.rider-forearm { stroke: #e9c9a6; stroke-width: 2.2; }
-.rider-neck { stroke: #e9c9a6; stroke-width: 2.4; }
-.rider-skin { fill: #e9c9a6; }
-.rider-ear { fill: #d9ae86; }
+.rider-forearm { stroke: var(--skin); stroke-width: 2.2; }
+.rider-neck { stroke: var(--skin); stroke-width: 2.4; }
+.rider-skin { fill: var(--skin); }
+.rider-ear { fill: var(--skin-shade); }
 .rider-hair { fill: var(--hair); }
-.rider-ink { stroke: var(--text); stroke-width: 0.85; }
+.rider-ink { stroke: #0b0b0b; stroke-width: 0.95; } /* black glasses frame in both themes */
 .rider-shoe { stroke: var(--text); stroke-width: 2.2; }
 .rider-far-shoe { stroke: var(--text); stroke-width: 2.2; opacity: 0.45; }
 .rider-crank { stroke-width: 1.4; }
